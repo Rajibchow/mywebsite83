@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link = rel = "stylesheet" type = "text/css" href = "css/style.css">
+</head>
+
+
+<body>
+
+    <!-- Everything here concerns the header of the website -->
+
+    <header class = "centralize-vertical">
+        <h1>My very good website</h1>
+    </header>
+
+    <!-- Buttons will be showcased in the code below, there are 3. -->
+
+    <nav class = "centralize-vertical">
+        <div>
+            <button>    <a href = "index.html">Home</a>                     </button>
+            <button>        <a href = "about-us.html">About us</a>            </button>
+            <button>      <a href = "contact-us.html">Contact Us</a>             </button>
+        </div>
+
+    </nav>
+
+    <main>
+        <h1 id = "title-text">Home Page</h1>
+        <button onclick = "sayHi()">Click me!</button>
+        <button onclick = "HideThePage()">Hide the text "Home Page"</button>
+    </main>
+
+    
+    <script>
+        //Javascript 
+        function sayHi(){
+            alert("Hey there, have a good day!");
+        }
+
+        function HideThePage(){
+            document.getElementById('title-text').style.display = 'none';
+
+        }
+
+
+    </script>
+
+    <footer class = "centralize-vertical">
+        <p>ITWD.130: Website Development <br> Created by Rajib Chowdhury</p>
+    </footer>
+
+</body>
+</html>

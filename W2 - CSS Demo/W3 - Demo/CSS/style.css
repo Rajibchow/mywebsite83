@@ -1,0 +1,51 @@
+/* Define's the general style for the website (below) */
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.centralize-vertical {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+
+/* Style configurations for header */
+
+header {
+    background: burlywood;
+    height: 20vh;
+}
+
+/* Style configurations for Nav */
+
+nav button {
+    padding: 10px;
+    margin: 5px;
+}
+
+nav button a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav {
+    background-color: lightskyblue;
+    height: 10vh;
+}
+
+/* Style configurations for main */
+
+main {
+    background-color: white;
+    min-height: 60vh;
+}
+
+/* Style configurations for footer */
+
+footer {
+    background-color: cadetblue;
+    min-height: 10vh;
+}
